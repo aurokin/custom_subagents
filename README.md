@@ -1,4 +1,15 @@
-# Custom Agents
+# Custom Agents — ARCHIVED
+
+> **This repo is archived.** Its agent definitions and generation pipeline
+> were absorbed into [`custom_skills`](https://github.com/aurokin/custom_skills)
+> (the `skm` CLI under `cli/`, definitions under `agents/`) at cutover on
+> 2026-07-10 (AUR-618). The `skm` state file now owns every file this tool
+> generated.
+>
+> **Do not run `shared-agents` (sync/clean/init) after cutover.** Two
+> managers writing the same files corrupts skm's ownership state and can
+> delete or orphan placements. Use `skm plan/apply` from `custom_skills`
+> instead.
 
 `custom_agents` is a small Python CLI for generating consumer-native agent
 definitions for Claude Code, GitHub Copilot, Codex, Cursor, and Gemini CLI from a shared source tree.
